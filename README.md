@@ -6,6 +6,14 @@
 
 Because we devs also deserve cool things, GitHub Wrapped is a self-hosted Vite + Svelte SPA that pulls your GitHub activity through the API and turns it into an animated slideshow, think Spotify Wrapped, but for commits. Clone it, drop in a token, run `pnpm dev`.
 
+## Screenshots
+
+<p align="center">
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped01.jpg" width="30%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped02.jpg" width="30%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped03.jpg" width="30%" />
+</p>
+
 ## What it does
 
 - **Intro** - profile card with avatar, name, bio, and year
