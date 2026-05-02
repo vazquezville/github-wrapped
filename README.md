@@ -9,9 +9,12 @@ Because we devs also deserve cool things, GitHub Wrapped is a self-hosted Vite +
 ## Screenshots
 
 <p align="center">
-  <img src="https://gabrielvazquez.com/git-screen/github-wrapped01.jpg" width="30%" />
-  <img src="https://gabrielvazquez.com/git-screen/github-wrapped02.jpg" width="30%" />
-  <img src="https://gabrielvazquez.com/git-screen/github-wrapped03.jpg" width="30%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped01.jpg" width="16%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped02.jpg" width="16%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped03.jpg" width="16%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped04.jpg" width="16%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped05.jpg" width="16%" />
+  <img src="https://gabrielvazquez.com/git-screen/github-wrapped06.jpg" width="16%" />
 </p>
 
 ## What it does
